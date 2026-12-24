@@ -1,5 +1,7 @@
 # Plainport
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-shaked113322-plainport-cf8a7a23/badge.svg)](https://www.tensorblock.co/mcp/servers/github-shaked113322-plainport-cf8a7a23)
+
 Plainport is a public, stateless MCP server and REST API for bounded web intake and deterministic data utilities. It helps autonomous agents inspect public pages, extract metadata and links, normalize feeds and sitemaps, convert HTML to Markdown, compare text, and validate JSON Schema.
 
 No model calls. No login. No JavaScript browser automation. No payload retention.
